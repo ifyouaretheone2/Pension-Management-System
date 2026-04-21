@@ -6,6 +6,8 @@
         <RouterLink to="/residents" class="link">老人档案</RouterLink>
         <RouterLink to="/staff" class="link">员工管理</RouterLink>
         <RouterLink to="/activities" class="link">活动管理</RouterLink>
+        <RouterLink to="/care-plans" class="link">护理计划</RouterLink>
+        <RouterLink to="/care-executions" class="link">执行记录</RouterLink>
       </nav>
     </header>
 
