@@ -110,13 +110,13 @@ async function generateDailyTasks() {
 }
 
 function startExecute(item: CareExecution) {
-  executingItem.value = item
   resetExecuteForm()
+  executingItem.value = item
 }
 
 function startSkip(item: CareExecution) {
-  skipItem.value = item
   resetSkipForm()
+  skipItem.value = item
 }
 
 async function submitExecute() {
